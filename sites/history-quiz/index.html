@@ -83,6 +83,11 @@ html.a-na *,html.a-na *::before,html.a-na *::after{animation:none!important;tran
 <div class="app">
 
 <style>
+.pt{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 24px;padding:14px 16px;border-radius:16px;background:#fff;border:2px solid var(--navy);color:var(--navy);text-decoration:none;box-shadow:0 4px 0 var(--line)}
+.pt svg{flex:none;width:30px;height:30px;fill:var(--navy)}
+.pt b{display:block;font-size:18px;font-weight:800;line-height:1.2}
+.pt span{display:block;font-size:14px;font-weight:400;color:var(--ink)}
+.pt i{margin-inline-start:auto;font-style:normal;font-size:22px;font-weight:800}
 .go{width:100%;margin:0 0 18px;background:var(--yellow);color:var(--ink);font-size:20px;min-height:58px;box-shadow:0 4px 0 #c99a0c}
 .ep{background:var(--deep);color:#fff;border-radius:18px;padding:20px 20px 18px;margin:0 0 24px;position:relative;overflow:hidden}
 .ep::after{content:"";position:absolute;left:-30px;bottom:-30px;width:120px;height:120px;border-radius:50%;border:14px solid var(--cyan);opacity:.18}
@@ -145,6 +150,7 @@ html.a-na *,html.a-na *::before,html.a-na *::after{animation:none!important;tran
       <div class="row"><button class="btn bl" id="epPlay"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span id="epPlayT">האזינו לפרק · 0:59</span></button><button class="btn br" id="epRead" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2.2H4zM4 10.4h16v2.2H4zM4 15.8h11v2.2H4z"/></svg><span id="epReadT">קראו את הפרק</span></button></div>
       <div class="tr" id="epTr"><p data-t="0">לפני שהייתה כאן עיר, היה כאן שם. טירה.</p><p data-t="7">בחפירות בשטח העיר נחשפו שרידי יישוב מהתקופה הביזנטית.</p><p data-t="12">אנשים חיו כאן, בין הכרמל לים, כבר לפני מאות רבות של שנים.</p><p data-t="17">בימי הצלבנים עמד במקום מנזר על שם יוחנן המטביל.</p><p data-t="22">מאוחר יותר קם כאן כפר שזכה לכינוי "טירת אל-לוז", טירת השקדים, והתפרסם במטעי הזיתים שלו.</p><p data-t="31">ובלב העיר עומד עד היום מבנה אבן בן כ-1,500 שנה.</p><p data-t="35">הוא היה כנסייה והיה מסגד, ומאז קום המדינה הוא "אם הבנים", בית הכנסת הראשון בטירת כרמל.</p><p data-t="41">ב-2022 הוא הוכרז כאתר מורשת.</p><p data-t="44">שכבות על שכבות של זמן. וזה רק הפרק הראשון.</p></div>
     </div>
+    <a class="pt" href="https://tiratcarmel2026.github.io/-/podtc/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a8 8 0 0 0-8 8v6a3 3 0 0 0 3 3h1v-7H6v-2a6 6 0 0 1 12 0v2h-2v7h1a3 3 0 0 0 3-3v-6a8 8 0 0 0-8-8z"/></svg><div><b>טירת כרמל מספרת את עצמה</b><span>מדריך האזנה בעיר – סיפורים, סיורים ורדיו</span></div><i aria-hidden="true">↖</i><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">(נפתח בחלון חדש)</span></a>
     <div class="tl" aria-hidden="true"><ol><li><b>1579</b>המסגד</li><li><b>1949</b>המעברות</li><li><b>1969</b>אליאש</li><li><b>2022</b>אתר מורשת</li></ol></div>
     <button class="btn b1" id="startBtn">פותחים את הארכיון ←</button>
   </div>
@@ -255,6 +261,7 @@ html.a-na *,html.a-na *::before,html.a-na *::after{animation:none!important;tran
       <button class="btn b3" id="dlBtn">שמירת תמונה</button>
       <button class="btn b3" id="chBtn">אתגר חבר/ה</button>
     </div>
+    <a class="pt" style="margin:0" href="https://tiratcarmel2026.github.io/-/podtc/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a8 8 0 0 0-8 8v6a3 3 0 0 0 3 3h1v-7H6v-2a6 6 0 0 1 12 0v2h-2v7h1a3 3 0 0 0 3-3v-6a8 8 0 0 0-8-8z"/></svg><div><b>טירת כרמל מספרת את עצמה</b><span>מדריך האזנה בעיר – סיפורים, סיורים ורדיו</span></div><i aria-hidden="true">↖</i><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">(נפתח בחלון חדש)</span></a>
     <button class="btn b2" id="againBtn">לפתוח את הארכיון מחדש</button>
   </div>
   <p class="note" id="note" aria-live="polite"></p>
