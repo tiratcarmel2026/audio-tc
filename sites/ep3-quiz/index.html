@@ -95,7 +95,7 @@ html.a-na *,html.a-na *::before,html.a-na *::after{animation:none!important;tran
 .ep .br{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
 .ep .btn svg{width:18px;height:18px;fill:currentColor;flex:none}
 .ep .bl .pa,.ep.on .bl .pl{display:none}.ep.on .bl .pa{display:block}
-.ep+.ep{background:var(--navy)}.ep.soon+.ep{background:var(--deep)}.ep.soon::after{display:none}
+.ep+.ep{background:var(--navy)}
 .vid{position:fixed;inset:0;z-index:45;display:none;background:rgba(0,0,0,.85);align-items:center;justify-content:center;padding:16px}
 .vid.on{display:flex}
 .vid .in{width:100%;max-width:960px}
@@ -146,12 +146,18 @@ html.a-na *,html.a-na *::before,html.a-na *::after{animation:none!important;tran
     <p>מוועד הכפר של 1950, דרך המועצה המקומית וראשיה, ועד היום שבו טירת כרמל הפכה לעיר. בכל שלב נפתחים תיקים חדשים מהארכיון.</p>
     <div class="chal" id="chal"></div>
     <button class="btn b1 go" id="startTop">מתחילים את החידון ←</button>
-    <div class="ep soon" style="background:#F4ECDC;color:#0F1C70;border:2px dashed #0F1C70"><small style="color:#F26649">סיפורה של עיר · פרק ג׳ · בקרוב</small><h2>ממעברה לעיר</h2><p style="opacity:1">הפרק עולה ביום שישי ב־12:00. בינתיים אפשר להאזין לפרקים הקודמים.</p></div>
+    <div class="ep" data-i="2">
+      <small>סיפורה של עיר · פרק ג׳ · חדש</small>
+      <h2>ממעברה לעיר</h2>
+      <p>1950–1992: ועד כפר, מועצה מקומית, מאבק על דיור – ועיר.</p>
+      <div class="row"><button class="btn bl epPlay" data-i="2"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span class="pt0">האזינו · 1:26</span></button><button class="btn br epWatch" data-i="2" data-v="https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@317d841d3c64a5af11ee2c3b27bf9450f6ec5835/sipura-shel-ir/ep3-mimabara-leir-720.mp4" data-p="https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@317d841d3c64a5af11ee2c3b27bf9450f6ec5835/sipura-shel-ir/ep3-poster.jpg" data-n="פרק ג׳ – ממעברה לעיר"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v12H3zM16 10l5-3v10l-5-3z"/></svg><span>צפו בפרק</span></button><button class="btn br epRead" data-i="2" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2.2H4zM4 10.4h16v2.2H4zM4 15.8h11v2.2H4z"/></svg><span class="rt0">קראו</span></button></div>
+      <div class="tr"><p data-t="0">מעברה היא מקום שאמורים לעבור בו.</p><p data-t="2">לא להישאר.</p><p data-t="4">אבל בטירה, מי שהגיע – נשאר.</p><p data-t="7">הם הגיעו לאוהלים ולפחונים, לשתי מעברות למרגלות הכרמל.</p><p data-t="11">ביוני אלף תשע מאות וחמישים הלכו לקלפי בפעם הראשונה,</p><p data-t="15">ובחרו את ועד הכפר טירה.</p><p data-t="17">באותו סתיו נדלק כאן החשמל.</p><p data-t="20">המים...</p><p data-t="21">זה כבר סיפור אחר.</p><p data-t="23">במרץ אלף תשע מאות חמישים ואחת קמה כאן מועצה מקומית.</p><p data-t="27">בראשה עמד משה אידלמן –</p><p data-t="29">בהתנדבות.</p><p data-t="31">שנתיים אחר כך בחרו התושבים בעצמם,</p><p data-t="33">ואברהם טיומקין נבחר לראש המועצה הראשון.</p><p data-t="37">באלף תשע מאות חמישים וארבע סופחו למועצה שתי המעברות.</p><p data-t="41">הכפר, הצפונית והדרומית – יישוב אחד.</p><p data-t="44">המעברה נשארה מאחור,</p><p data-t="46">אבל המאבק על בית לא נגמר.</p><p data-t="49">בסוף שנות השישים נבחר לראשות המועצה כרמל אליאש, בן שלושים וחמש.</p><p data-t="54">הוא נפגש עם ראש הממשלה גולדה מאיר בעניין מצוקת הדיור.</p><p data-t="59">וכשהבנייה התעכבה – הכניס תשעים משפחות לדירות ריקות.</p><p data-t="64">שנה אחרי שנה, שכונה אחרי שכונה,</p><p data-t="67">היישוב הקטן גדל.</p><p data-t="69">ובאלף תשע מאות תשעים ושתיים, ארבעים ואחת שנה אחרי שקמה המועצה,</p><p data-t="73">טירת כרמל הפכה לעיר.</p><p data-t="75">מעברה היא מקום שאמורים לעבור בו.</p><p data-t="79">אצלנו עברו –</p><p data-t="81">והקימו עיר.</p><p data-t="82">סיפורה של עיר. פרק ג׳: ממעברה לעיר.</p></div>
+    </div>
     <div class="ep" data-i="1">
       <small>סיפורה של עיר · פרק ב׳</small>
       <h2>סיפור המעברה</h2>
       <p>1949–1954: מאות משפחות, שתי מעברות, בית כנסת אחד וצלם שתיעד הכול.</p>
-      <div class="row"><button class="btn bl epPlay" data-i="1"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span class="pt0">האזינו · 1:57</span></button><button class="btn br epWatch" data-i="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v12H3zM16 10l5-3v10l-5-3z"/></svg><span>צפו בפרק</span></button><button class="btn br epRead" data-i="1" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2.2H4zM4 10.4h16v2.2H4zM4 15.8h11v2.2H4z"/></svg><span class="rt0">קראו</span></button></div>
+      <div class="row"><button class="btn bl epPlay" data-i="1"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span class="pt0">האזינו · 1:57</span></button><button class="btn br epWatch" data-i="1" data-v="https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@2eeefff463f8d6d16e88367222593e528244f6a9/sipura-shel-ir/ep2-sipur-hamaabara-720.mp4" data-p="https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@2eeefff463f8d6d16e88367222593e528244f6a9/sipura-shel-ir/ep2-poster.jpg" data-n="פרק ב׳ – סיפור המעברה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v12H3zM16 10l5-3v10l-5-3z"/></svg><span>צפו בפרק</span></button><button class="btn br epRead" data-i="1" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2.2H4zM4 10.4h16v2.2H4zM4 15.8h11v2.2H4z"/></svg><span class="rt0">קראו</span></button></div>
       <div class="tr"><p data-t="6">בפברואר 1949 הגיעו המשפחות הראשונות לבתי הכפר טירה, למרגלות הכרמל.</p><p data-t="18">בתוך חודשים ספורים גרו כאן כ-700 משפחות, כ-2,900 נפש.</p><p data-t="24">חלקם עיבדו את האדמות, ואחרים פתחו מחדש חנויות ובתי מלאכה.</p><p data-t="30">במישור שממערב לבתים קמו שתי מעברות.</p><p data-t="35">בצפונית גרו בעיקר עולי רומניה, ובדרומית עולי עיראק, רובם יוצאי מוסול.</p><p data-t="40">אוהלים, מחסור במים, ועד סוף 1952 צריפים.</p><p data-t="46">רוב מי שמצא פרנסה יצא כל בוקר לחיפה.</p><p data-t="51">ביוני 1951 הגיע למעברה הצלם טדי ברונר.</p><p data-t="57">יצחק חדד מלמד את בנו אלף-בית. מדלן חדד שוטפת כלים בברזייה המשותפת.</p><p data-t="62">חיים הופמן מנהל את המכולת, ושושנה רוטנברג מוויצ"ו עוזרת לאם צעירה ולתינוקה.</p><p data-t="70">יוצאי מוסול הביאו איתם שלושה ספרי תורה, וב-1952 הקימו במעברה הדרומית את בית הכנסת ברזני.</p><p data-t="80">ועוד ב-1949 נוסדה הפועל טירת הכרמל.</p><p data-t="84">כמו שסיפרו ותיקי המעברה: "חילקנו סירים של אוכל, ושיחקנו בחצרות כדורגל."</p><p data-t="92">ב-1954 צורפו שתי המעברות למועצה המקומית. הכפר, הצפונית והדרומית – יישוב אחד.</p><p data-t="101">והשמות נשארו. עד היום, במפת הכתובות של טירת כרמל: מעברה צפונית, מעברה דרומית.</p></div>
     </div>
     <div class="ep" data-i="0">
@@ -291,13 +297,13 @@ html.a-na *,html.a-na *::before,html.a-na *::after{animation:none!important;tran
 </style>
 <div class="pod" id="pod">
   <button class="pp" id="pp" aria-label="השמעת הפרק"><svg class="pl" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg><svg class="pa" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
-  <div class="meta"><small>האזינו תוך כדי משחק</small><b id="podT">פרק ב׳ – סיפור המעברה</b><div class="bar" id="pbar" role="slider" aria-label="התקדמות הפרק" tabindex="0"><span><i id="pfill"></i></span></div></div>
-  <time id="ptime">1:57</time>
+  <div class="meta"><small>האזינו תוך כדי משחק</small><b id="podT">פרק ג׳ – ממעברה לעיר</b><div class="bar" id="pbar" role="slider" aria-label="התקדמות הפרק" tabindex="0"><span><i id="pfill"></i></span></div></div>
+  <time id="ptime">1:26</time>
   <button class="rd" id="pRead" aria-label="קריאת הפרק"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2.2H4zM4 10.4h16v2.2H4zM4 15.8h11v2.2H4z"/></svg></button>
 </div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT"><div class="in"><div class="hd"><div><small id="shS">סיפורה של עיר</small><h2 id="shT"></h2></div><button class="x" id="shX" aria-label="סגירה">×</button></div><div class="tr" id="shTr"></div></div></div>
 <div class="vid" id="vid" role="dialog" aria-modal="true" aria-labelledby="vT"><div class="in"><div class="hd"><h2 id="vT">פרק ב׳ – סיפור המעברה</h2><button class="x" id="vX" aria-label="סגירת הסרטון">×</button></div><video id="vEl" controls playsinline preload="none" poster="https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@2eeefff463f8d6d16e88367222593e528244f6a9/sipura-shel-ir/ep2-poster.jpg"><source src="https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@2eeefff463f8d6d16e88367222593e528244f6a9/sipura-shel-ir/ep2-sipur-hamaabara-720.mp4" type="video/mp4"></video></div></div>
-<audio id="aud" preload="metadata" src="https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@2eeefff463f8d6d16e88367222593e528244f6a9/sipura-shel-ir/ep2-sipur-hamaabara.m4a"></audio>
+<audio id="aud" preload="metadata" src="https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@317d841d3c64a5af11ee2c3b27bf9450f6ec5835/sipura-shel-ir/ep3-mimabara-leir.m4a"></audio>
 </div>
 
 <script>
@@ -418,7 +424,7 @@ A.ontimeupdate=()=>{const d=A.duration||1;$('pfill').style.width=(A.currentTime/
 A.onended=()=>{A.currentTime=0};
 $('pbar').onclick=e=>{const r=$('pbar').getBoundingClientRect();if(A.duration)A.currentTime=A.duration*Math.min(1,Math.max(0,(r.right-e.clientX)/r.width))};
 $('pbar').onkeydown=e=>{if(e.key==='ArrowLeft'){A.currentTime+=5}else if(e.key==='ArrowRight'){A.currentTime-=5}};
-const EP=[{t:'פרק א׳ – טירת השקדים',src:'https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@fb930c2a45d00607af0a8663e5538db3cfedaa13/sipura-shel-ir/ep1-tirat-hashkedim.m4a',d:'0:59'},{t:'פרק ב׳ – סיפור המעברה',src:A.getAttribute('src'),d:'1:57'}];let cur=1;
+const EP=[{t:'פרק א׳ – טירת השקדים',src:'https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@fb930c2a45d00607af0a8663e5538db3cfedaa13/sipura-shel-ir/ep1-tirat-hashkedim.m4a',d:'0:59'},{t:'פרק ב׳ – סיפור המעברה',src:'https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@2eeefff463f8d6d16e88367222593e528244f6a9/sipura-shel-ir/ep2-sipur-hamaabara.m4a',d:'1:57'},{t:'פרק ג׳ – ממעברה לעיר',src:'https://cdn.jsdelivr.net/gh/tiratcarmel2026/audio-tc@317d841d3c64a5af11ee2c3b27bf9450f6ec5835/sipura-shel-ir/ep3-mimabara-leir.m4a',d:'1:26'}];let cur=2;
 const card=i=>document.querySelector('.ep[data-i="'+i+'"]');
 const sync=()=>{const t=A.currentTime;document.querySelectorAll('.ep[data-i="'+cur+'"] .tr p, #shTr p').forEach(p=>{const n=p.nextElementSibling;p.classList.toggle('now',!A.paused&&t>=+p.dataset.t&&(!n||t<+n.dataset.t))})};
 const setEp=i=>{if(i===cur)return;cur=i;A.src=EP[i].src;$('podT').textContent=EP[i].t;$('ptime').textContent=EP[i].d;$('pfill').style.width='0%';document.querySelectorAll('.ep .tr p').forEach(p=>p.classList.remove('now'))};
@@ -430,7 +436,7 @@ document.querySelectorAll('.ep .tr p').forEach(p=>p.onclick=()=>{const i=+p.clos
 $('pRead').onclick=()=>{$('shT').textContent=EP[cur].t;const tr=card(cur).querySelector('.tr');$('shTr').innerHTML=tr.innerHTML;$('shTr').querySelectorAll('p').forEach(p=>p.onclick=()=>{A.currentTime=+p.dataset.t;A.play().catch(()=>{})});sync();$('sheet').classList.add('on');$('shX').focus()};
 $('shX').onclick=()=>$('sheet').classList.remove('on');
 $('sheet').onclick=e=>{if(e.target===$('sheet'))$('sheet').classList.remove('on')};
-const V=$('vEl');document.querySelectorAll('.epWatch').forEach(b=>b.onclick=()=>{A.pause();$('vid').classList.add('on');$('vX').focus();V.play().catch(()=>{})});
+const V=$('vEl');document.querySelectorAll('.epWatch').forEach(b=>b.onclick=()=>{A.pause();if(V.dataset.v!==b.dataset.v){V.dataset.v=b.dataset.v;V.poster=b.dataset.p;V.src=b.dataset.v;$('vT').textContent=b.dataset.n}$('vid').classList.add('on');$('vX').focus();V.play().catch(()=>{})});
 const vClose=()=>{V.pause();$('vid').classList.remove('on')};$('vX').onclick=vClose;$('vid').onclick=e=>{if(e.target===$('vid'))vClose()};
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('vid').classList.contains('on'))vClose()});
 addEventListener('keydown',e=>{if(e.key==='Escape')$('sheet').classList.remove('on')});
